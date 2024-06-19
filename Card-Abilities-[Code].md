@@ -86,6 +86,20 @@ special_abilities:["Deadly"]
 //And add "Frenzy" to special abilities
 special_abilities:["Frenzy"]
 ```
+* * Truestrike (Bullseye)
+```json
+{
+"$type":"PvZCards.Engine.Components.Truestrike, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+     "$data":{ "Counters":
+                 {
+                  "IsPersistent":true,
+                  "Counters":[ { SourceId:-1, Duration:0, Value:0 } ]
+                 }
+}
+
+//And add "Truestrike" to special abilities
+special_abilities:["Truestrike"]
+```
 * * All lanes attack
 ```json
 {
