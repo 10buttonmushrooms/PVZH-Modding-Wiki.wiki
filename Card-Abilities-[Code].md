@@ -44,7 +44,6 @@ special_abilities:["Armor"]
 ```
 * * Unhurtable (Shieled)
 ```json
-// Must be added via "GraantAbilityEffectDescriptor" in an "EffectEntitesDescriptor"
 {
 "$type": "PvZCards.Engine.Components.GrantAbilityEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
      "$data": {
@@ -53,6 +52,7 @@ special_abilities:["Armor"]
      "AbilityValue": 0
               }
 }
+// Must be added via "GraantAbilityEffectDescriptor" in an "EffectEntitesDescriptor"
 ```
 * * Untrickable
 ```json
