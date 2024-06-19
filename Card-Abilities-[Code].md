@@ -42,6 +42,18 @@
 //And add "Armor" to special abilities
 special_abilities:["Armor"]
 ```
+* * Unhurtable (Shieled)
+```json
+// Must be added via "GraantAbilityEffectDescriptor" in an "EffectEntitesDescriptor"
+{
+"$type": "PvZCards.Engine.Components.GrantAbilityEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+     "$data": {
+     "GrantableAbilityType": "Unhurtable",
+     "Duration": "Permanent",
+     "AbilityValue": 0
+              }
+}
+```
 * * Untrickable
 ```json
 {
