@@ -1,0 +1,8 @@
+- [Card data & Localized Strings](https://cdn.discordapp.com/attachments/1091760184403165296/1252743612907786240/Card_Data.7z?ex=667353e8&is=66720268&hm=49a34510834cb3cc2aef83ad909c973227bc6da9b93a353921aee7d052c2f3b8&)
+- [Game Textures](https://cdn.discordapp.com/attachments/1091760184403165296/1252014586668781680/auto.7z?ex=6670acf2&is=666f5b72&hm=599962a7bf23e227c113c1eceaadd21676e15693a67531e6663bf2a26c401b36&)
+- [Card Textures (Edited just like game textures)](https://cdn.discordapp.com/attachments/1091760184403165296/1252060258373734472/atlas.7z?ex=6670d77b&is=666f85fb&hm=b716e56ae48ee6fb7a2fbc7cad97d9d3e9854efdc6bd25b188f7a184b627e076&)
+- [Hacked Decks (Modded and Original)](https://cdn.discordapp.com/attachments/1091760184403165296/1252286979404595210/Decks.7z?ex=6671aaa2&is=66705922&hm=13bbca42b5fa67fb300cf2024d5ef627391c1f33323a838832403b7c00c741dc&)
+- [Hacked Deck Maker (Updated!)](https://cdn.discordapp.com/attachments/1091760184403165296/1252822087954075669/Deck_Maker.7z?ex=66739cfe&is=66724b7e&hm=a2f890bd71a7c8252a23fe22d4b3ce1e89b0d866302dda00357c858f50a6e918&)
+- [All heroes](https://cdn.discordapp.com/attachments/1091760184403165296/1252287617282609173/Heroes.7z?ex=6671ab3a&is=667059ba&hm=8ca8365ca3147bf9999f872cb111fab70904eaabe6d18e3aef59af9c89b5b76e&)
+- [All Cards (Easy Peasy w/Green Shadow. Recycle Extras. Costs 10 Gems for 1 million sparks)](https://cdn.discordapp.com/attachments/1091760184403165296/1252288341043449856/Cards.7z?ex=6671abe6&is=66705a66&hm=f25a905ef10f3dd5c6e86a00b5048da7cf7343510f261839065aa12ab8683a0c&)
+- [Modding Tutorials (Discord Server)](https://discord.gg/526TcphNRy)
